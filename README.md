@@ -35,6 +35,7 @@ I fix bugs and send pull requests to projects I use, mostly Home Assistant integ
 <details>
 <summary><b>Latest 10 pull requests</b></summary>
 
+- 🟣 Merged · [Don't let an inner function read its caller's variables (#925)](https://github.com/custom-components/pyscript/pull/935) — `custom-components/pyscript`
 - 🟣 Merged · [Use the new comprehension scoping in every function (#919 follow-up)](https://github.com/custom-components/pyscript/pull/924) — `custom-components/pyscript`
 - 🟣 Merged · [Require lowercase index in processing mode values](https://github.com/Kometa-Team/Quickstart/pull/1982) — `Kometa-Team/Quickstart`
 - 🟣 Merged · [Add the --timings option to the Kometa run options](https://github.com/Kometa-Team/Quickstart/pull/1981) — `Kometa-Team/Quickstart`
@@ -44,7 +45,6 @@ I fix bugs and send pull requests to projects I use, mostly Home Assistant integ
 - 🟣 Merged · [Recognize TVDb, TMDb and IMDb IDs in Plex NFO Series agent GUIDs](https://github.com/Kometa-Team/Kometa/pull/3880) — `Kometa-Team/Kometa`
 - 🟣 Merged · [Support super().prop for pyscript properties](https://github.com/custom-components/pyscript/pull/923) — `custom-components/pyscript`
 - 🟣 Merged · [Docs: how to read an attribute's old and new values (#433)](https://github.com/custom-components/pyscript/pull/922) — `custom-components/pyscript`
-- 🟣 Merged · [Let trigger expressions start and end with blanks and span lines (#617)](https://github.com/custom-components/pyscript/pull/921) — `custom-components/pyscript`
 
 </details>
 <!-- CONTRIBUTIONS:END -->
