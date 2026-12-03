@@ -35,6 +35,8 @@ I fix bugs and send pull requests to projects I use, mostly Home Assistant integ
 <details>
 <summary><b>Latest 10 pull requests</b></summary>
 
+- 🟢 Open · [CLI store readers: a store that never answers is said once, and again when it answers (#4187)](https://github.com/autonomous-ai/openharness/pull/4723) — `autonomous-ai/openharness`
+- ⚪ Closed · [Show Antigravity CLI sessions in the office, including runs nested in another session](https://github.com/marmottajr/habblaud/pull/274) — `marmottajr/habblaud`
 - 🟣 Merged · [Don't let an inner function read its caller's variables (#925)](https://github.com/custom-components/pyscript/pull/935) — `custom-components/pyscript`
 - 🟣 Merged · [Use the new comprehension scoping in every function (#919 follow-up)](https://github.com/custom-components/pyscript/pull/924) — `custom-components/pyscript`
 - 🟣 Merged · [Require lowercase index in processing mode values](https://github.com/Kometa-Team/Quickstart/pull/1982) — `Kometa-Team/Quickstart`
@@ -43,8 +45,6 @@ I fix bugs and send pull requests to projects I use, mostly Home Assistant integ
 - 🟣 Merged · [Fix mal_all genre source lost on import and export](https://github.com/Kometa-Team/Quickstart/pull/1979) — `Kometa-Team/Quickstart`
 - 🟣 Merged · [Fix outdated README docker run example and Logscan scope note](https://github.com/Kometa-Team/Quickstart/pull/1978) — `Kometa-Team/Quickstart`
 - 🟣 Merged · [Recognize TVDb, TMDb and IMDb IDs in Plex NFO Series agent GUIDs](https://github.com/Kometa-Team/Kometa/pull/3880) — `Kometa-Team/Kometa`
-- 🟣 Merged · [Support super().prop for pyscript properties](https://github.com/custom-components/pyscript/pull/923) — `custom-components/pyscript`
-- 🟣 Merged · [Docs: how to read an attribute's old and new values (#433)](https://github.com/custom-components/pyscript/pull/922) — `custom-components/pyscript`
 
 </details>
 <!-- CONTRIBUTIONS:END -->
