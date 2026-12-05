@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Notable contributions
-        uses: HoneyBearTech/metrics@48ae553714a50b66b74b521cb3dd1be7b043784e # master
+        uses: HoneyBearTech/metrics@3444b633a059a76fcd65af6fc120c6c553776c4c # master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
@@ -28,7 +28,7 @@ jobs:
           plugin_notable_repositories: yes
 
       - name: Languages
-        uses: HoneyBearTech/metrics@48ae553714a50b66b74b521cb3dd1be7b043784e # master
+        uses: HoneyBearTech/metrics@3444b633a059a76fcd65af6fc120c6c553776c4c # master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
@@ -40,7 +40,7 @@ jobs:
           plugin_languages_details: percentage
 
       - name: Achievements
-        uses: HoneyBearTech/metrics@48ae553714a50b66b74b521cb3dd1be7b043784e # master
+        uses: HoneyBearTech/metrics@3444b633a059a76fcd65af6fc120c6c553776c4c # master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
