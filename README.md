@@ -36,7 +36,7 @@ I fix bugs and send pull requests to projects I use, mostly Home Assistant integ
 <summary><b>Latest 10 pull requests</b></summary>
 
 - 🟢 Open · [Use Karlsruhe's new calendar address on 3.0 (#8222)](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8334) — `mampfes/hacs_waste_collection_schedule`
-- 🟢 Open · [Show Hastings NZ collections on their real weekday on 3.0 (#8235)](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8333) — `mampfes/hacs_waste_collection_schedule`
+- 🟣 Merged · [Show Hastings NZ collections on their real weekday on 3.0 (#8235)](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8333) — `mampfes/hacs_waste_collection_schedule`
 - ⚪ Closed · [Use Karlsruhe's new calendar address on 3.0 (#8222)](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8332) — `mampfes/hacs_waste_collection_schedule`
 - ⚪ Closed · [Show Hastings NZ collections on their real weekday on 3.0 (#8235)](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8331) — `mampfes/hacs_waste_collection_schedule`
 - 🟢 Open · [CLI store readers: a store that never answers is said once, and again when it answers (#4187)](https://github.com/autonomous-ai/openharness/pull/4723) — `autonomous-ai/openharness`
