@@ -127,16 +127,16 @@
             </section>
             <section class="column">
                 <h3 class="field">Recently used languages</h3>
-                <small>estimation from 355kb of code in 193 edited files across 29 commits over last 13 days</small>
+                <small>estimation from 198kb of code in 156 edited files across 21 commits over last 14 days</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="260.8773288760243" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="260.8773288760243" y="0" width="103.08695829426394" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="363.96428717028823" y="0" width="90.60662888825472" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="454.570916058543" y="0" width="5.42908394145705" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="255.43996314444865" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="255.43996314444865" y="0" width="105.90191397579261" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="361.34187712024124" y="0" width="93.08078904384972" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="454.42266616409097" y="0" width="5.577333835909034" height="8" fill="#384d54"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -148,7 +148,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>56.71%</div>
+                                <div>55.53%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -159,7 +159,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>19.7%</div>
+                                <div>20.23%</div>
                             </small>
                         </div>
                     </section>
@@ -172,7 +172,7 @@
                                 Shell
                             </div>
                             <small>
-                                <div>22.41%</div>
+                                <div>23.02%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -183,7 +183,7 @@
                                 Dockerfile
                             </div>
                             <small>
-                                <div>1.18%</div>
+                                <div>1.21%</div>
                             </small>
                         </div>
                     </section>
