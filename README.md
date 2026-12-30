@@ -35,16 +35,16 @@ I fix bugs and send pull requests to projects I use, mostly Home Assistant integ
 <details>
 <summary><b>Latest 10 pull requests</b></summary>
 
+- 🟢 Open · [fix(install): install.ps1 only deletes an empty folder or Plugged's own](https://github.com/TriptoAfsin/plugged/pull/28) — `TriptoAfsin/plugged`
+- 🟣 Merged · [fix(probe-linux): eject only the drive's own partitions (F33)](https://github.com/TriptoAfsin/plugged/pull/25) — `TriptoAfsin/plugged`
+- 🟣 Merged · [fix(probe-windows): leave the owner's name out of Bluetooth searches (F07)](https://github.com/TriptoAfsin/plugged/pull/24) — `TriptoAfsin/plugged`
+- 🟣 Merged · [fix(find): delete the last word at a character boundary (F53)](https://github.com/TriptoAfsin/plugged/pull/21) — `TriptoAfsin/plugged`
 - 🟣 Merged · [Use Karlsruhe's new calendar address on 3.0 (#8222)](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8334) — `mampfes/hacs_waste_collection_schedule`
 - 🟣 Merged · [Show Hastings NZ collections on their real weekday on 3.0 (#8235)](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8333) — `mampfes/hacs_waste_collection_schedule`
 - ⚪ Closed · [Use Karlsruhe's new calendar address on 3.0 (#8222)](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8332) — `mampfes/hacs_waste_collection_schedule`
 - ⚪ Closed · [Show Hastings NZ collections on their real weekday on 3.0 (#8235)](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8331) — `mampfes/hacs_waste_collection_schedule`
 - 🟣 Merged · [CLI store readers: a store that never answers is said once, and again when it answers (#4187)](https://github.com/autonomous-ai/openharness/pull/4723) — `autonomous-ai/openharness`
 - ⚪ Closed · [Show Antigravity CLI sessions in the office, including runs nested in another session](https://github.com/marmottajr/habblaud/pull/274) — `marmottajr/habblaud`
-- 🟣 Merged · [Don't let an inner function read its caller's variables (#925)](https://github.com/custom-components/pyscript/pull/935) — `custom-components/pyscript`
-- 🟣 Merged · [Use the new comprehension scoping in every function (#919 follow-up)](https://github.com/custom-components/pyscript/pull/924) — `custom-components/pyscript`
-- 🟣 Merged · [Require lowercase index in processing mode values](https://github.com/Kometa-Team/Quickstart/pull/1982) — `Kometa-Team/Quickstart`
-- 🟣 Merged · [Add the --timings option to the Kometa run options](https://github.com/Kometa-Team/Quickstart/pull/1981) — `Kometa-Team/Quickstart`
 
 </details>
 <!-- CONTRIBUTIONS:END -->
