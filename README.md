@@ -35,7 +35,7 @@ I fix bugs and send pull requests to projects I use, mostly Home Assistant integ
 <details>
 <summary><b>Latest 10 pull requests</b></summary>
 
-- 🟢 Open · [fix(install): install.ps1 only deletes an empty folder or Plugged's own](https://github.com/TriptoAfsin/plugged/pull/28) — `TriptoAfsin/plugged`
+- 🟣 Merged · [fix(install): install.ps1 only deletes an empty folder or Plugged's own](https://github.com/TriptoAfsin/plugged/pull/28) — `TriptoAfsin/plugged`
 - 🟣 Merged · [fix(probe-linux): eject only the drive's own partitions (F33)](https://github.com/TriptoAfsin/plugged/pull/25) — `TriptoAfsin/plugged`
 - 🟣 Merged · [fix(probe-windows): leave the owner's name out of Bluetooth searches (F07)](https://github.com/TriptoAfsin/plugged/pull/24) — `TriptoAfsin/plugged`
 - 🟣 Merged · [fix(find): delete the last word at a character boundary (F53)](https://github.com/TriptoAfsin/plugged/pull/21) — `TriptoAfsin/plugged`
